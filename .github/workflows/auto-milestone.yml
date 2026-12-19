@@ -4,6 +4,10 @@ on:
   issues:
     types: [opened]
 
+permissions: {}
+
 jobs:
   auto-milestone:
+    permissions:
+      issues: write
     uses: ArtisanPack-UI/.github/.github/workflows/auto-milestone.yml@main
