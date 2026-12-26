@@ -7,3 +7,4 @@ Exported design boards, linked from the issues in this repository. This branch h
 - `public-form/`: Forms 2.0, the form visitors fill in (#192)
 - `settings-notifications-confirmations/`: Forms 2.0, settings, notifications and confirmations (#194)
 - `integrations-delivery-log/`: Forms 2.0, integrations and the delivery log (#195)
+- `submissions-entry-ai/`: Forms 2.0, submissions, entry detail and the AI tools (#196)
